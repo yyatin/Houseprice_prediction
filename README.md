@@ -1,0 +1,1 @@
+This project aims to predict house prices using Machine Learning techniques. By analyzing various features such as location, size, number of rooms, and other factors, the model estimates the price of a house accurately.
